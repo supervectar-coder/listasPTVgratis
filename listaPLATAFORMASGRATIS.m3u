@@ -21,6 +21,14 @@
 "image": "https://i.ibb.co/hJ830MKY/PLUTO-TV.png",
 "url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_es.m3u"},
 
+{"name": "SAMSUNG TV PLUS (no disponible)",
+"image": "https://i.ibb.co/VYZ8K7VQ/Samsung-TVPLUS.png",
+"url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/samsungtvplus_es.m3u"},
+
+{"name": "PLEX TV (no disponible)",
+"image": "https://i.ibb.co/fYdCrJy7/PLEX.jpg",
+"url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plex_es.m3u"},
+
 {"name": "RUNTIME TV (no disponible)",
 "image": "https://i.ibb.co/3msVTk5w/RUNTIME.png",
 "url": "https://af1c1onados.vercel.app/TV.FREE.RuntimeTV.w3u"}]}
