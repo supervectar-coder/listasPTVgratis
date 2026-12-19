@@ -17,6 +17,10 @@
 "image": "https://i.ibb.co/rGGXwDmz/RAKUTEN.png",
 "url": "https://www.apsattv.com/rakuten_es.m3u"},
 
+{"name": "PLUTO TV",
+"image": "https://i.ibb.co/hJ830MKY/PLUTO-TV.png",
+"url": "https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/refs/heads/main/playlists/plutotv_es.m3u"},
+
 {"name": "RUNTIME TV (no disponible)",
 "image": "https://i.ibb.co/3msVTk5w/RUNTIME.png",
 "url": "https://af1c1onados.vercel.app/TV.FREE.RuntimeTV.w3u"}]}
